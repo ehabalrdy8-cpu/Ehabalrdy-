@@ -20,9 +20,8 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-
       - name: Prepare Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v2
 
       - name: Prepare Gradle
         uses: gradle/actions/setup-gradle@v4
